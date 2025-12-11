@@ -194,7 +194,6 @@ body {
 .menu-btn {
     display: none;
     cursor: pointer;
-    font-size: 30px;
 }
 
 .mobile-menu {
@@ -235,7 +234,6 @@ body {
 
 .close-btn {
     cursor: pointer;
-    font-size: 40px;
     position: absolute;
     right: 15px;
 }
