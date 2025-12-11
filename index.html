@@ -58,8 +58,8 @@
     <header class="header">
       <img src="assets/images/logo.svg" alt="logo" class="logo" height="35px">
 
-      <div class="menu-btn" id="openMenu" onclick="toOpenMenu()">
-        ☰
+      <div id="openMenu" onclick="toOpenMenu()">
+        <img src="assets/images/icon-menu.svg" alt="hamburger menu logo" class="menu-btn" width="27px" height="23px">
       </div>
 
       <nav class="nav">
@@ -154,7 +154,9 @@
   <div class="overlay" id="overlay" onclick="toCloseMenu()"></div>
   
   <div class="mobile-menu" id="mobileMenu">
-    <div class="close-btn" id="closeMenu" onclick="toCloseMenu()">✕</div>
+    <div id="closeMenu" onclick="toCloseMenu()">
+      <img src="assets/images/icon-menu-close.svg" alt="icon close menu" class="close-btn" width="27px" height="23px">
+    </div>
     
     <ul class="mobile-links">
       <li><a href="#">Home</a></li>
